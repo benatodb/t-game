@@ -1,6 +1,6 @@
 {
-  "name": "Survivors · T-Day",
-  "short_name": "Survivors",
+  "name": "T-Game",
+  "short_name": "T-Game",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
